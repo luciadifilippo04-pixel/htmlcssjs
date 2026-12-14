@@ -1,0 +1,14 @@
+/*reset rule*/
+*{
+    margin: auto;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/*here begings the body*/
+
+p {
+    text-transform: capitalize;
+    color: black;
+    font-size: larger;
+}
